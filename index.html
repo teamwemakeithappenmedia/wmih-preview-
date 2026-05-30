@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="We Make It Happen Media — Commercials, video, photography, and content strategy for businesses that want to look serious online. Serving Greater Houston.">
+<title>We Make It Happen Media | Client Preview</title>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#050505;--bg2:#0B0B0D;--bg3:#111111;
+  --border:rgba(255,255,255,0.08);--border-md:rgba(255,255,255,0.13);--border-hi:rgba(255,255,255,0.22);
+  --text:#F5F5F0;--text2:#A1A1A1;--text3:#6F6F6F;
+  --max:1200px;
+  --ff:"Helvetica Neue",Helvetica,Arial,sans-serif
+}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--ff);-webkit-font-smoothing:antialiased;overflow-x:hidden;line-height:1.6}
+a{text-decoration:none;color:inherit}
+
+/* PDF BAR */
+.pdf-bar{padding:11px 40px;display:flex;justify-content:flex-end;gap:8px;background:var(--bg2);border-bottom:1px solid var(--border)}
+.pdf-btn{padding:8px 16px;border-radius:6px;font-size:11px;font-weight:600;letter-spacing:.04em;cursor:pointer;font-family:var(--ff);border:1px solid var(--border-md);background:transparent;color:var(--text3);transition:border-color .2s,color .2s}
+.pdf-btn:hover{border-color:var(--border-hi);color:var(--text)}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:200;height:58px;display:flex;align-items:center;background:rgba(5,5,5,.93);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);border-bottom:1px solid var(--border)}
+.nav-inner{max-width:var(--max);margin:0 auto;padding:0 40px;width:100%;display:flex;align-items:center;justify-content:space-between}
+.nav-brand{font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--text);text-decoration:none;white-space:nowrap}
+.nav-r{display:flex;align-items:center;gap:20px}
+.nav-link{font-size:12px;color:var(--text3);text-decoration:none;transition:color .2s;letter-spacing:.02em;white-space:nowrap}
+.nav-link:hover{color:var(--text)}
+.nav-sep{width:1px;height:16px;background:var(--border-md)}
+.nav-btn{padding:8px 16px;border-radius:7px;font-size:12px;font-weight:600;text-decoration:none;transition:all .2s;letter-spacing:.02em;display:inline-block;white-space:nowrap}
+.nb-g{border:1px solid var(--border-md);color:var(--text2)}.nb-g:hover{border-color:var(--border-hi);color:var(--text)}
+.nb-s{background:var(--text);color:var(--bg)}.nb-s:hover{opacity:.88}
+.mob-btn{display:none;background:transparent;border:none;color:var(--text);font-size:20px;cursor:pointer;padding:4px 8px;line-height:1}
+
+/* MOBILE MENU */
+.mob-menu{display:none;position:fixed;top:58px;left:0;right:0;z-index:199;background:var(--bg2);border-bottom:1px solid var(--border);flex-direction:column;padding:12px 0}
+.mob-menu.open{display:flex}
+.mm-link{padding:13px 24px;font-size:14px;color:var(--text2);text-decoration:none;border-bottom:1px solid var(--border);transition:color .2s}
+.mm-link:last-child{border-bottom:none}
+.mm-link:hover,.mm-cta{color:var(--text)}
+.mm-cta{font-weight:700}
+
+/* UTILS */
+.inner{max-width:var(--max);margin:0 auto;padding:0 40px}
+.lbl{font-size:10px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--text3);margin-bottom:18px;display:block}
+.s-title{font-size:clamp(28px,4vw,48px);font-weight:800;letter-spacing:-.04em;line-height:1.04;color:var(--text);margin-bottom:20px}
+.s-body{font-size:16px;color:var(--text2);line-height:1.75;font-weight:300;max-width:580px}
+.section{padding:96px 0;border-bottom:1px solid var(--border)}
+.alt{background:var(--bg2)}
+.btn{padding:13px 24px;border-radius:8px;font-size:13px;font-weight:700;text-decoration:none;transition:all .2s;display:inline-block;letter-spacing:.01em}
+.btn-w{background:var(--text);color:var(--bg)}.btn-w:hover{opacity:.87}
+.btn-g{border:1px solid var(--border-md);color:var(--text2)}.btn-g:hover{border-color:var(--border-hi);color:var(--text);background:rgba(255,255,255,.03)}
+
+/* HERO */
+#hero{min-height:100vh;display:flex;align-items:center;padding:120px 0 80px;border-bottom:1px solid var(--border)}
+.hero-wrap{max-width:var(--max);margin:0 auto;padding:0 40px;width:100%;display:grid;grid-template-columns:1fr 380px;gap:64px;align-items:center}
+.hero-eyebrow{font-size:10px;font-weight:700;letter-spacing:.25em;text-transform:uppercase;color:var(--text3);margin-bottom:28px}
+h1{font-size:clamp(44px,7vw,84px);font-weight:800;letter-spacing:-.05em;line-height:.96;color:var(--text);margin-bottom:24px}
+.hero-sub{font-size:17px;color:var(--text2);line-height:1.7;font-weight:300;max-width:460px;margin-bottom:10px}
+.hero-support{font-size:13px;color:var(--text3);margin-bottom:6px}
+.hero-btns{display:flex;gap:10px;flex-wrap:wrap;margin:32px 0 16px}
+.hero-note{font-size:12px;color:var(--text3)}
+
+/* HERO CARDS */
+.hero-cards{display:flex;flex-direction:column;gap:8px}
+.h-card{background:var(--bg2);border:1px solid var(--border);border-radius:12px;padding:16px 20px;transition:border-color .25s,transform .25s,background .25s;cursor:default}
+.h-card:hover{border-color:var(--border-md);background:var(--bg3);transform:translateX(-4px)}
+.h-card-title{font-size:14px;font-weight:700;letter-spacing:-.02em;color:var(--text);margin-bottom:3px}
+.h-card-sub{font-size:11px;color:var(--text3)}
+
+/* TRUST */
+.trust-inner{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start}
+.trust-promise{margin-top:28px;padding:18px 22px;border:1px solid var(--border-md);border-radius:10px;background:var(--bg2);font-size:13px;color:var(--text2);line-height:1.7;font-style:italic}
+.trust-stats{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border);border:1px solid var(--border)}
+.t-stat{background:var(--bg2);padding:28px 24px}
+.t-stat-n{font-size:30px;font-weight:800;letter-spacing:-.04em;color:var(--text);margin-bottom:4px}
+.t-stat-l{font-size:11px;color:var(--text3);letter-spacing:.05em}
+
+/* GRIDS */
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--border);border:1px solid var(--border);margin-top:40px}
+.c-card{background:var(--bg2);padding:28px 22px;transition:background .2s;cursor:default}
+.c-card:hover{background:var(--bg3)}
+.c-title{font-size:14px;font-weight:700;letter-spacing:-.02em;color:var(--text);margin-bottom:8px}
+.c-body{font-size:12px;color:var(--text3);line-height:1.65}
+.svc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--border);border:1px solid var(--border);margin-top:40px}
+.svc-card{background:var(--bg2);padding:26px 22px;transition:background .25s;cursor:default}
+.svc-card:hover{background:var(--bg3)}
+.svc-num{font-size:10px;color:var(--text3);font-weight:700;letter-spacing:.1em;margin-bottom:12px;transition:color .2s}
+.svc-card:hover .svc-num{color:var(--text2)}
+.svc-name{font-size:14px;font-weight:700;letter-spacing:-.02em;color:var(--text);margin-bottom:7px}
+.svc-desc{font-size:12px;color:var(--text3);line-height:1.6}
+.q-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);border:1px solid var(--border);margin-top:40px}
+.q-card{background:var(--bg2);padding:32px 26px;transition:background .2s;cursor:default}
+.q-card:hover{background:var(--bg3)}
+.q-title{font-size:14px;font-weight:700;letter-spacing:-.02em;color:var(--text);margin-bottom:8px}
+.q-body{font-size:12px;color:var(--text3);line-height:1.65}
+
+/* HOW IT FEELS */
+.hif-blocks{display:flex;flex-direction:column;gap:1px;background:var(--border);border:1px solid var(--border);margin-top:40px}
+.hif-block{background:var(--bg2);padding:32px 40px;display:grid;grid-template-columns:260px 1fr;gap:48px;align-items:center;transition:background .2s;cursor:default}
+.hif-block:hover{background:var(--bg3)}
+.hif-title{font-size:18px;font-weight:800;letter-spacing:-.03em;color:var(--text)}
+.hif-body{font-size:14px;color:var(--text2);line-height:1.7}
+
+/* PROCESS */
+.process-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--border);border:1px solid var(--border);margin-top:40px}
+.p-step{background:var(--bg2);padding:32px 26px;transition:background .2s;cursor:default}
+.p-step:hover{background:var(--bg3)}
+.p-num{font-size:10px;font-weight:700;letter-spacing:.18em;color:var(--text3);margin-bottom:16px}
+.p-title{font-size:18px;font-weight:800;letter-spacing:-.03em;color:var(--text);margin-bottom:10px}
+.p-body{font-size:12px;color:var(--text3);line-height:1.65}
+
+/* SERIOUS */
+.serious-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border);border:1px solid var(--border);margin-top:40px}
+.serious-col{background:var(--bg2);padding:36px}
+.serious-col-title{font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--text3);margin-bottom:24px;padding-bottom:14px;border-bottom:1px solid var(--border)}
+.serious-list{display:flex;flex-direction:column;gap:10px}
+.serious-item{font-size:14px;color:var(--text2);display:flex;gap:12px;align-items:flex-start}
+.serious-item::before{content:'—';color:var(--text3);flex-shrink:0;font-size:12px;margin-top:1px}
+
+/* INSTAGRAM */
+.ig-card{margin-top:36px;border:1px solid var(--border-md);border-radius:16px;overflow:hidden;max-width:520px}
+.ig-head{padding:18px 22px;background:var(--bg2);border-bottom:1px solid var(--border);display:flex;align-items:center;gap:14px}
+.ig-av{width:36px;height:36px;border-radius:50%;background:var(--bg3);border:1px solid var(--border-md);display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;color:var(--text3);flex-shrink:0}
+.ig-handle{font-size:14px;font-weight:700;color:var(--text)}
+.ig-sub{font-size:11px;color:var(--text3);margin-top:2px}
+.ig-body{padding:22px;background:var(--bg2)}
+.ig-desc{font-size:14px;color:var(--text2);line-height:1.7;margin-bottom:18px}
+.ig-btn{display:inline-block;padding:12px 22px;border-radius:8px;background:var(--text);color:var(--bg);font-size:13px;font-weight:700;text-decoration:none;transition:opacity .2s}
+.ig-btn:hover{opacity:.87}
+
+/* CONTACT */
+.contact-btns{display:flex;gap:10px;flex-wrap:wrap;margin:28px 0 32px}
+.contact-rows{display:flex;flex-direction:column;border:1px solid var(--border);max-width:520px}
+.c-row{padding:15px 18px;border-bottom:1px solid var(--border);display:flex;gap:20px;align-items:center;font-size:13px;transition:background .2s}
+.c-row:last-child{border-bottom:none}
+.c-row:hover{background:var(--bg3)}
+.c-lbl{color:var(--text3);width:76px;flex-shrink:0;font-size:11px;letter-spacing:.05em}
+.c-row a{color:var(--text2);text-decoration:none;transition:color .2s}
+.c-row a:hover{color:var(--text)}
+
+/* FOOTER */
+footer{border-top:1px solid var(--border);padding:28px 0}
+.f-inner{max-width:var(--max);margin:0 auto;padding:0 40px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
+.f-brand{font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+.f-links{display:flex;gap:20px}
+.f-links a{font-size:11px;color:var(--text3);text-decoration:none;transition:color .2s}
+.f-links a:hover{color:var(--text)}
+.f-note{font-size:11px;color:var(--text3)}
+
+/* REVEAL */
+.r{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.r.on{opacity:1;transform:none}
+
+/* MOBILE */
+@media(max-width:960px){
+  .inner,.nav-inner,.f-inner{padding:0 24px}
+  .nav-r{display:none}
+  .mob-btn{display:block}
+  .hero-wrap{grid-template-columns:1fr;gap:0;padding:0 24px}
+  .hero-cards{display:none}
+  .trust-inner{grid-template-columns:1fr;gap:40px}
+  .grid4{grid-template-columns:1fr 1fr}
+  .svc-grid{grid-template-columns:1fr 1fr}
+  .q-grid{grid-template-columns:1fr 1fr}
+  .hif-block{grid-template-columns:1fr;gap:10px;padding:24px}
+  .process-steps{grid-template-columns:1fr 1fr}
+  .serious-grid{grid-template-columns:1fr}
+  .section{padding:72px 0}
+  .pdf-bar{padding:10px 24px}
+}
+@media(max-width:540px){
+  .grid4,.svc-grid,.q-grid,.process-steps{grid-template-columns:1fr}
+  .contact-btns{flex-direction:column;align-items:flex-start}
+  .f-links{display:none}
+  h1{font-size:44px}
+}
+
+/* PRINT */
+@media print{
+  :root{
+    --bg:#fff;--bg2:#f6f6f6;--bg3:#eee;
+    --border:#ddd;--border-md:#ccc;--border-hi:#bbb;
+    --text:#0a0a0a;--text2:#444;--text3:#888
+  }
+  body{background:#fff;color:#0a0a0a}
+  nav,.pdf-bar,.mob-btn,.mob-menu,.hero-cards{display:none!important}
+  #hero{min-height:auto;padding-top:32px}
+  .r{opacity:1!important;transform:none!important}
+  a{color:#0a0a0a}
+  .btn-w{background:#0a0a0a;color:#fff}
+  .ig-btn{background:#0a0a0a;color:#fff}
+  .section{page-break-inside:avoid;border-bottom:1px solid #e0e0e0}
+  footer{border-top:1px solid #e0e0e0}
+  .trust-inner,.serious-grid{grid-template-columns:1fr 1fr}
+  .grid4{grid-template-columns:repeat(4,1fr)}
+  .svc-grid{grid-template-columns:repeat(4,1fr)}
+  .q-grid{grid-template-columns:repeat(3,1fr)}
+  .process-steps{grid-template-columns:repeat(4,1fr)}
+  .hif-block{grid-template-columns:200px 1fr}
+}
+</style>
+</head>
+<body>
+
+<div class="pdf-bar">
+  <button class="pdf-btn" id="dlTop">&#x2913;&nbsp; Download PDF Preview</button>
+  <button class="pdf-btn" onclick="window.print()">Print / Save as PDF</button>
+</div>
+
+<nav>
+  <div class="nav-inner">
+    <a href="#hero" class="nav-brand">We Make It Happen Media</a>
+    <div class="nav-r">
+      <a href="#instagram" class="nav-link">Work</a>
+      <a href="#trust" class="nav-link">What We Do</a>
+      <a href="#compound" class="nav-link">Why It Matters</a>
+      <a href="https://www.instagram.com/wemakeithappenmedia/" target="_blank" rel="noopener" class="nav-link">Instagram</a>
+      <a href="#contact" class="nav-link">Contact</a>
+      <div class="nav-sep"></div>
+      <a href="tel:+19362061331" class="nav-btn nb-g">Call Now</a>
+      <a href="mailto:wemakeithappenmedia@gmail.com" class="nav-btn nb-s">Email Us</a>
+    </div>
+    <button class="mob-btn" id="mobBtn">&#9776;</button>
+  </div>
+</nav>
+
+<div class="mob-menu" id="mobMenu">
+  <a href="#trust" class="mm-link">What We Do</a>
+  <a href="#compound" class="mm-link">Why It Matters</a>
+  <a href="#services" class="mm-link">Services</a>
+  <a href="#instagram" class="mm-link">Work</a>
+  <a href="#contact" class="mm-link">Contact</a>
+  <a href="tel:+19362061331" class="mm-link mm-cta">Call 936-206-1331</a>
+  <a href="mailto:wemakeithappenmedia@gmail.com" class="mm-link mm-cta">Email Us</a>
+</div>
+
+<section id="hero">
+  <div class="hero-wrap">
+    <div>
+      <div class="hero-eyebrow r">We Make It Happen Media</div>
+      <h1 class="r">Content Built<br>With Intention</h1>
+      <p class="hero-sub r">Commercials, video, photography, and strategy for businesses that want to look serious online.</p>
+      <p class="hero-support r">Serving the Greater Houston area for nearly four years.</p>
+      <p class="hero-support r">Built for serious partners who want their vision captured the right way.</p>
+      <div class="hero-btns r">
+        <a href="#instagram" class="btn btn-w">See The Work</a>
+        <a href="tel:+19362061331" class="btn btn-g">Call Now</a>
+        <a href="mailto:wemakeithappenmedia@gmail.com" class="btn btn-g">Email Us</a>
+      </div>
+      <p class="hero-note r">Available 24/7 by call or email.</p>
+    </div>
+    <div class="hero-cards r">
+      <div class="h-card"><div class="h-card-title">Commercials</div><div class="h-card-sub">Business, offer, story</div></div>
+      <div class="h-card"><div class="h-card-title">Photography</div><div class="h-card-sub">Brand, team, product</div></div>
+      <div class="h-card"><div class="h-card-title">Strategy</div><div class="h-card-sub">What to create and why</div></div>
+      <div class="h-card"><div class="h-card-title">Content Coaching</div><div class="h-card-sub">Confidence on camera</div></div>
+      <div class="h-card"><div class="h-card-title">Color Grading</div><div class="h-card-sub">Polished, consistent finish</div></div>
+      <div class="h-card"><div class="h-card-title">Sound Design</div><div class="h-card-sub">Audio that elevates</div></div>
+      <div class="h-card"><div class="h-card-title">Social Presence</div><div class="h-card-sub">Visible. Trusted. Consistent.</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="trust" class="section">
+  <div class="inner">
+    <div class="trust-inner">
+      <div>
+        <span class="lbl r">What We Do</span>
+        <h2 class="s-title r">We Help Businesses Look Active, Trusted, And Worth Choosing.</h2>
+        <p class="s-body r" style="margin-bottom:16px">Most businesses do not need random content. They need clear visuals, consistent messaging, and a stronger first impression.</p>
+        <p class="s-body r">WMIH creates content that helps people understand what you do, trust what you offer, and remember your business after they leave the page.</p>
+        <div class="trust-promise r">We promise growth in the areas that matter first: presence, trust, clarity, consistency, and visibility.</div>
+      </div>
+      <div class="trust-stats r">
+        <div class="t-stat"><div class="t-stat-n">3+</div><div class="t-stat-l">Years in Greater Houston</div></div>
+        <div class="t-stat"><div class="t-stat-n">HTX</div><div class="t-stat-l">Greater Houston area</div></div>
+        <div class="t-stat"><div class="t-stat-n">100%</div><div class="t-stat-l">Commercial-first</div></div>
+        <div class="t-stat"><div class="t-stat-n">24/7</div><div class="t-stat-l">Always available</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="compound" class="section alt">
+  <div class="inner">
+    <span class="lbl r">Why It Matters</span>
+    <h2 class="s-title r">Content That Builds Compounding Visibility</h2>
+    <p class="s-body r" style="margin-bottom:12px">The right content keeps working after the day it is delivered. Every video, photo, commercial, and story becomes part of your online presence and gives people more ways to find, trust, and understand your business.</p>
+    <p class="s-body r">That is the difference between posting randomly and building a media presence that compounds over time.</p>
+    <div class="grid4">
+      <div class="c-card r"><div class="c-title">Social Presence</div><div class="c-body">Every piece of content adds to the way your business looks online.</div></div>
+      <div class="c-card r"><div class="c-title">Trust</div><div class="c-body">People can see who you are before they ever call.</div></div>
+      <div class="c-card r"><div class="c-title">Discovery</div><div class="c-body">Content gives new people more ways to find and understand your business.</div></div>
+      <div class="c-card r"><div class="c-title">Long Term Use</div><div class="c-body">The same content supports social, websites, ads, and sales conversations.</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="section">
+  <div class="inner">
+    <span class="lbl r">What We Bring To The Table</span>
+    <h2 class="s-title r">What We Create</h2>
+    <div class="svc-grid">
+      <div class="svc-card r"><div class="svc-num">01</div><div class="svc-name">Commercials</div><div class="svc-desc">Videos built around your business, your offer, and the moment that matters.</div></div>
+      <div class="svc-card r"><div class="svc-num">02</div><div class="svc-name">Short Form Video</div><div class="svc-desc">Consistent videos made for attention, trust, and visibility.</div></div>
+      <div class="svc-card r"><div class="svc-num">03</div><div class="svc-name">Photography</div><div class="svc-desc">Professional images for websites, social media, ads, teams, and brand presence.</div></div>
+      <div class="svc-card r"><div class="svc-num">04</div><div class="svc-name">Testimonials</div><div class="svc-desc">Real customer and employee stories that make trust easier to build.</div></div>
+      <div class="svc-card r"><div class="svc-num">05</div><div class="svc-name">Brand Strategy</div><div class="svc-desc">Direction on what to film, what to say, and how content should support the business.</div></div>
+      <div class="svc-card r"><div class="svc-num">06</div><div class="svc-name">Content Coaching</div><div class="svc-desc">Guidance that helps owners, teams, and staff feel more natural on camera.</div></div>
+      <div class="svc-card r"><div class="svc-num">07</div><div class="svc-name">Sound Design</div><div class="svc-desc">Audio choices that make each video feel more polished and intentional.</div></div>
+      <div class="svc-card r"><div class="svc-num">08</div><div class="svc-name">Color Grading</div><div class="svc-desc">A professional finish that gives visuals a clean and consistent look.</div></div>
+      <div class="svc-card r"><div class="svc-num">09</div><div class="svc-name">Hands Off Production</div><div class="svc-desc">We plan, film, direct, edit, and deliver so you stay focused on the business.</div></div>
+      <div class="svc-card r"><div class="svc-num">10</div><div class="svc-name">Drone Video</div><div class="svc-desc">Aerial visuals for businesses, properties, events, and campaigns.</div></div>
+      <div class="svc-card r"><div class="svc-num">11</div><div class="svc-name">Website Visuals</div><div class="svc-desc">Photo and video assets that make a business look stronger online.</div></div>
+      <div class="svc-card r"><div class="svc-num">12</div><div class="svc-name">Ad Creative</div><div class="svc-desc">Short videos built with clear hooks, offers, and messaging.</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="quality" class="section alt">
+  <div class="inner">
+    <span class="lbl r">Every Detail Matters</span>
+    <h2 class="s-title r">Top Tier Is Not Just The Camera</h2>
+    <p class="s-body r">It is the direction, sound, pacing, color, story, and final delivery working together.</p>
+    <div class="q-grid">
+      <div class="q-card r"><div class="q-title">Cinema Line Equipment</div><div class="q-body">Professional cameras and production tools for a stronger final image.</div></div>
+      <div class="q-card r"><div class="q-title">Sound Effects</div><div class="q-body">Audio details that make content feel more alive and intentional.</div></div>
+      <div class="q-card r"><div class="q-title">Color Grading</div><div class="q-body">A polished finish that helps every piece feel consistent and premium.</div></div>
+      <div class="q-card r"><div class="q-title">Photography Cameras</div><div class="q-body">Clean professional stills for websites, social media, ads, and brand presence.</div></div>
+      <div class="q-card r"><div class="q-title">Strategy</div><div class="q-body">A plan behind what is filmed, why it matters, and how it should be used.</div></div>
+      <div class="q-card r"><div class="q-title">Delivery</div><div class="q-body">Finished content prepared for social media, websites, ads, and sales use.</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="howit" class="section">
+  <div class="inner">
+    <span class="lbl r">Built For Businesses That Care How They Are Seen</span>
+    <h2 class="s-title r">Some businesses need a video.<br>Serious businesses need more.</h2>
+    <p class="s-body r">Work, team, offer, and reputation — presented with intention.</p>
+    <div class="hif-blocks">
+      <div class="hif-block r"><div class="hif-title">Capture The Moment</div><div class="hif-body">For events, launches, stories, customer experiences, and moments that should not be missed.</div></div>
+      <div class="hif-block r"><div class="hif-title">Bring The Vision To Life</div><div class="hif-body">For owners who know what they are building and need the visuals to finally match it.</div></div>
+      <div class="hif-block r"><div class="hif-title">Stay Visible</div><div class="hif-body">For businesses that want consistent content without having to plan, film, and edit everything themselves.</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="process" class="section alt">
+  <div class="inner">
+    <span class="lbl r">How We Work</span>
+    <h2 class="s-title r">A Hands Off Process With Real Direction</h2>
+    <div class="process-steps">
+      <div class="p-step r"><div class="p-num">STEP 01</div><div class="p-title">Understand</div><div class="p-body">We learn the business, the offer, the audience, and what needs to be shown.</div></div>
+      <div class="p-step r"><div class="p-num">STEP 02</div><div class="p-title">Direct</div><div class="p-body">We guide the content, the message, the shots, and the moments that matter.</div></div>
+      <div class="p-step r"><div class="p-num">STEP 03</div><div class="p-title">Create</div><div class="p-body">We film with professional equipment, strong visuals, clean sound, and a clear plan.</div></div>
+      <div class="p-step r"><div class="p-num">STEP 04</div><div class="p-title">Deliver</div><div class="p-body">The client receives polished content ready for social, websites, ads, and sales use.</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="serious" class="section">
+  <div class="inner">
+    <span class="lbl r">For Serious Partners Only</span>
+    <h2 class="s-title r">Built for people who care about<br>the way their business is seen.</h2>
+    <p class="s-body r">We work best with owners, brands, and teams that are ready to bring their vision to life and show up with intention.</p>
+    <div class="serious-grid r">
+      <div class="serious-col">
+        <div class="serious-col-title">This Is For</div>
+        <div class="serious-list">
+          <div class="serious-item">Business owners with a real offer</div>
+          <div class="serious-item">Service based businesses</div>
+          <div class="serious-item">High ticket brands</div>
+          <div class="serious-item">Growing teams</div>
+          <div class="serious-item">Companies that need stronger visuals</div>
+          <div class="serious-item">Businesses that want consistency</div>
+          <div class="serious-item">People who care about quality</div>
+        </div>
+      </div>
+      <div class="serious-col">
+        <div class="serious-col-title">This Is Not For</div>
+        <div class="serious-list">
+          <div class="serious-item">Random cheap videos with no direction</div>
+          <div class="serious-item">Posting with no consistency</div>
+          <div class="serious-item">No care for the final look</div>
+          <div class="serious-item">Businesses that just want to post to post</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="houston" class="section alt">
+  <div class="inner">
+    <span class="lbl r">Our Market</span>
+    <h2 class="s-title r">Serving The Greater Houston Area</h2>
+    <p class="s-body r" style="margin-bottom:16px">For nearly four years, WMIH has helped businesses across the Greater Houston area create stronger visuals, better content, and a more serious online presence.</p>
+    <p class="s-body r">From local service brands to growing teams, our focus stays the same: make the business look as real online as it is in person.</p>
+  </div>
+</section>
+
+<section id="instagram" class="section">
+  <div class="inner">
+    <span class="lbl r">See The Work</span>
+    <h2 class="s-title r">Recent Projects</h2>
+    <p class="s-body r">View recent projects, behind the scenes, and client content on Instagram.</p>
+    <div class="ig-card r">
+      <div class="ig-head">
+        <div class="ig-av">WM</div>
+        <div>
+          <div class="ig-handle">@wemakeithappenmedia</div>
+          <div class="ig-sub">We Make It Happen Media &middot; Greater Houston, TX</div>
+        </div>
+      </div>
+      <div class="ig-body">
+        <p class="ig-desc">Commercials, video, photography, and content strategy. Content built with intention for businesses that want to look serious online.</p>
+        <a href="https://www.instagram.com/wemakeithappenmedia/" target="_blank" rel="noopener" class="ig-btn">Open Instagram</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section alt" style="border-bottom:none">
+  <div class="inner">
+    <span class="lbl r">Contact</span>
+    <h2 class="s-title r">Ready When You Are</h2>
+    <p class="s-body r">Call or email anytime. Available 24/7.</p>
+    <div class="contact-btns r">
+      <a href="tel:+19362061331" class="btn btn-w">Call 936-206-1331</a>
+      <a href="mailto:wemakeithappenmedia@gmail.com" class="btn btn-g">Email WMIH</a>
+      <a href="https://www.instagram.com/wemakeithappenmedia/" target="_blank" rel="noopener" class="btn btn-g">Instagram</a>
+    </div>
+    <div class="contact-rows r">
+      <div class="c-row"><span class="c-lbl">Phone</span><a href="tel:+19362061331">936-206-1331</a></div>
+      <div class="c-row"><span class="c-lbl">Email</span><a href="mailto:wemakeithappenmedia@gmail.com">wemakeithappenmedia@gmail.com</a></div>
+      <div class="c-row"><span class="c-lbl">Instagram</span><a href="https://www.instagram.com/wemakeithappenmedia/" target="_blank" rel="noopener">@wemakeithappenmedia</a></div>
+    </div>
+  </div>
+</section>
+
+<div class="pdf-bar" style="border-top:1px solid var(--border);border-bottom:none">
+  <button class="pdf-btn" id="dlBottom">&#x2913;&nbsp; Download PDF Preview</button>
+  <button class="pdf-btn" onclick="window.print()">Print / Save as PDF</button>
+</div>
+
+<footer>
+  <div class="f-inner">
+    <div class="f-brand">We Make It Happen Media</div>
+    <div class="f-links">
+      <a href="tel:+19362061331">936-206-1331</a>
+      <a href="mailto:wemakeithappenmedia@gmail.com">Email</a>
+      <a href="https://www.instagram.com/wemakeithappenmedia/" target="_blank" rel="noopener">Instagram</a>
+    </div>
+    <div class="f-note">Greater Houston, TX &middot; Available 24/7</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var obs=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');obs.unobserve(e.target)}});
+  },{threshold:0.08});
+  document.querySelectorAll('.r').forEach(function(el){obs.observe(el)});
+
+  var mobBtn=document.getElementById('mobBtn');
+  var mobMenu=document.getElementById('mobMenu');
+  if(mobBtn&&mobMenu){
+    mobBtn.addEventListener('click',function(){mobMenu.classList.toggle('open')});
+    mobMenu.querySelectorAll('.mm-link').forEach(function(l){
+      l.addEventListener('click',function(){mobMenu.classList.remove('open')});
+    });
+    document.addEventListener('click',function(e){
+      if(!mobBtn.contains(e.target)&&!mobMenu.contains(e.target))mobMenu.classList.remove('open');
+    });
+  }
+
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click',function(e){
+      var t=document.querySelector(this.getAttribute('href'));
+      if(t){e.preventDefault();window.scrollTo({top:t.getBoundingClientRect().top+window.pageYOffset-70,behavior:'smooth'});}
+    });
+  });
+
+  function doPrint(){window.print();}
+  var d1=document.getElementById('dlTop');
+  var d2=document.getElementById('dlBottom');
+  if(d1)d1.addEventListener('click',doPrint);
+  if(d2)d2.addEventListener('click',doPrint);
+})();
+</script>
+</body>
+</html>
